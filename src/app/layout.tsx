@@ -2,6 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "https://correo-de-otay.vercel.app"
+  ),
   title: "Correo de Otay | Dirección Física y Apartados Postales en San Diego (Otay Mesa)",
   description:
     "Tu dirección física real en San Diego a 3 minutos de la Garita de Otay. Recibe paquetes de Amazon, UPS, FedEx, DHL, autopartes, pallets y correspondencia desde $10.50/mes. También seguros de auto para México y EE.UU.",
