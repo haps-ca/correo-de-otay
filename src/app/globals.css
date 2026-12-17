@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-navy: #0B2D6B;
+  --color-brand-navy-dark: #071D47;
+  --color-brand-navy-light: #164496;
+  --color-brand-red: #E11D2E;
+  --color-brand-red-dark: #BE1221;
+  --color-brand-kraft: #D4A359;
+  --color-brand-kraft-soft: #FDF6E9;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Subtle diagonal postal stripe accent */
+.postal-stripe {
+  background: repeating-linear-gradient(
+    -45deg,
+    #0B2D6B,
+    #0B2D6B 14px,
+    #ffffff 14px,
+    #ffffff 22px,
+    #E11D2E 22px,
+    #E11D2E 36px,
+    #ffffff 36px,
+    #ffffff 44px
+  );
+}
